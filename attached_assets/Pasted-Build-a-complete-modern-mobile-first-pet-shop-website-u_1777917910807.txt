@@ -1,0 +1,103 @@
+Build a complete, modern, mobile-first pet shop website using only HTML, CSS, and vanilla JavaScript (no frameworks, no dependencies). The project must be a single file called index.html, fully exportable to GitHub and deployable on Vercel with zero configuration and zero errors.
+
+== BUSINESS INFO ==
+Business name: Petshop Mania de Patas
+Location: Manaus, Amazonas, Brasil
+All website content must be written in Brazilian Portuguese (pt-BR).
+
+== TECHNICAL REQUIREMENTS ==
+- Single file: index.html (all CSS and JS embedded inside)
+- No external dependencies, no npm, no package.json
+- No build step required
+- Must work perfectly when opened directly in browser
+- Fully responsive and mobile-first (90% of users are on mobile)
+- Fast loading, clean semantic HTML5
+- Compatible with Vercel static deployment out of the box
+
+== DESIGN REQUIREMENTS ==
+- Modern, warm, and welcoming design
+- Color palette: warm orange (#FF6B2B), white (#FFFFFF), soft dark (#1A1A2E), and light gray (#F8F8F8)
+- Use Google Fonts (Poppins) loaded via CDN link tag
+- Use Font Awesome icons loaded via CDN link tag
+- Smooth scroll behavior
+- Hover animations on cards and buttons
+- WhatsApp floating button (bottom right corner, always visible)
+- Professional pet shop aesthetic, NOT generic or template-looking
+
+== SECTIONS (in this exact order) ==
+
+1. HEADER / NAVBAR
+- Logo with paw print icon + "Mania de Patas" text
+- Sticky navigation with links: Início, Serviços, Sobre Nós, Contato
+- Mobile hamburger menu with smooth open/close animation
+
+2. HERO SECTION
+- Full-width hero with gradient background (orange to dark)
+- Headline: "Seu Pet Merece o Melhor Cuidado"
+- Subheadline: "Banho, tosa, produtos e muito amor em Manaus, AM"
+- Two CTA buttons: "Agendar pelo WhatsApp" (links to wa.me/55) and "Ver Serviços" (smooth scrolls)
+- Decorative paw print pattern or subtle animal silhouettes in background
+
+3. SERVICES SECTION
+- Section title: "Nossos Serviços"
+- Display service cards in a responsive grid (2 columns mobile, 4 desktop)
+- Each card has an icon, title, and short description
+- Cards:
+  * 🛁 Banho & Tosa — "Cuidado completo para deixar seu pet cheiroso e bonito"
+  * 🏠 Retirada na Loja — "Venha nos visitar e leve o melhor para o seu pet"
+  * 🚗 Delivery — "Entregamos produtos na sua casa em Manaus"
+  * 💊 Medicamentos Pet — "Disponibilizamos medicamentos para o bem-estar do seu animal"
+  * 💳 Diversas Formas de Pagamento — "Cartão de crédito, débito e pagamentos por NFC"
+  * ⚡ Visita Rápida — "Atendimento ágil para quem tem pressa"
+
+4. ABOUT SECTION
+- Section title: "Sobre a Mania de Patas"
+- Two-column layout (stacks on mobile): text left, image placeholder right
+- Text content:
+  "Somos uma petshop localizada em Manaus, Amazonas, dedicada a oferecer os melhores produtos e serviços para o seu animal de estimação. Com atendimento carinhoso e profissional, cuidamos do seu pet como se fosse nosso. Aqui você encontra tudo que seu bichinho precisa, desde produtos alimentares até medicamentos e serviços de higiene."
+- Image placeholder: a warm-colored div with a paw print icon centered inside (no external image needed)
+- Add 3 highlight badges below text: "❤️ Atendimento Humanizado", "📍 Manaus, AM", "🐾 Produtos de Qualidade"
+
+5. WHY CHOOSE US SECTION
+- Section title: "Por que escolher a Mania de Patas?"
+- 3 horizontal feature blocks with icon, title, short text:
+  * 🌟 Equipe Especializada — "Profissionais apaixonados por animais"
+  * 🏆 Produtos de Qualidade — "Só o melhor para a saúde e felicidade do seu pet"
+  * 📱 Fácil de Contatar — "Fale conosco pelo WhatsApp a qualquer momento"
+
+6. CONTACT SECTION
+- Section title: "Fale Conosco"
+- Display info cards:
+  * 📍 Localização: Manaus, Amazonas, Brasil
+  * 📱 WhatsApp: Clique para conversar (link to wa.me/55)
+  * 🕐 Horário: Segunda a Sábado — adicione placeholder "Entre em contato para confirmar horários"
+- Embed Google Maps iframe placeholder (gray box with map pin icon and text "Nos encontre no Google Maps")
+
+7. FOOTER
+- Dark background
+- Logo + tagline: "Cuidando do seu pet com amor 🐾"
+- Quick links: Início, Serviços, Contato
+- Text: "© 2026 Mania de Patas — Manaus, AM. Todos os direitos reservados."
+- Small paw print decorative icons
+
+== FLOATING WHATSAPP BUTTON ==
+- Fixed position bottom-right
+- Green circle (#25D366) with WhatsApp icon (Font Awesome)
+- Subtle pulse animation
+- Links to: https://wa.me/55 (placeholder number)
+- Tooltip on hover: "Fale conosco no WhatsApp"
+
+== INTERACTIONS ==
+- Smooth scroll for all internal navigation links
+- Hamburger menu toggle on mobile
+- Cards with box-shadow lift effect on hover
+- Scroll-triggered fade-in animation for sections (use Intersection Observer API)
+- Active nav link highlight based on scroll position
+
+== VERCEL DEPLOYMENT NOTES ==
+This project has NO build step. When deploying to Vercel:
+- Framework Preset: Other
+- Build Command: (leave empty)
+- Output Directory: . (root)
+- Install Command: (leave empty)
+The index.html in the root will be served directly. No vercel.json needed.
