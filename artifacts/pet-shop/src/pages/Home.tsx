@@ -214,7 +214,6 @@ export default function Home() {
             {[
               { icon: Scissors, title: "Banho & Tosa", desc: "Cuidado completo para deixar seu pet cheiroso e bonito" },
               { icon: Store, title: "Retirada na Loja", desc: "Venha nos visitar e leve o melhor para o seu pet" },
-              { icon: Truck, title: "Delivery", desc: "Entregamos produtos na sua casa em Manaus" },
               { icon: Pill, title: "Medicamentos Pet", desc: "Disponibilizamos medicamentos para o bem-estar do seu animal" },
               { icon: CreditCard, title: "Diversas Formas de Pagamento", desc: "Cartão de crédito, débito e pagamentos por NFC" },
               { icon: Zap, title: "Visita Rápida", desc: "Atendimento ágil para quem tem pressa" },
@@ -321,7 +320,7 @@ export default function Home() {
               <motion.div 
                 key={idx}
                 variants={fadeIn}
-                className="bg-white p-8 rounded-2xl shadow-sm text-center"
+                className="text-center"
               >
                 <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 shadow-md shadow-primary/20">
                   <feature.icon className="w-10 h-10 text-white" />
