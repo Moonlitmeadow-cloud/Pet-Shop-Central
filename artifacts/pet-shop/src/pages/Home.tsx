@@ -283,8 +283,6 @@ export default function Home() {
                   <PawPrint className="w-32 h-32 text-white/90 mx-auto mb-6" />
                   <h3 className="text-3xl font-bold text-white tracking-tight">Mania de Patas</h3>
                 </div>
-                {/* Decorative elements */}
-                <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.2),transparent)]"></div>
               </div>
             </motion.div>
           </div>
