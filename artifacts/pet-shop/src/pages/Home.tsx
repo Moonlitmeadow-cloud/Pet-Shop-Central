@@ -270,21 +270,6 @@ export default function Home() {
                 ))}
               </div>
             </motion.div>
-
-            <motion.div 
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="w-full lg:w-1/2"
-            >
-              <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative flex items-center justify-center bg-gradient-to-br from-primary/80 to-primary/20 p-8 border-4 border-white">
-                <div className="text-center">
-                  <PawPrint className="w-32 h-32 text-white/90 mx-auto mb-6" />
-                  <h3 className="text-3xl font-bold text-white tracking-tight">Mania de Patas</h3>
-                </div>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
